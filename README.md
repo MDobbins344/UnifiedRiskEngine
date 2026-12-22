@@ -36,7 +36,7 @@ Feeding an option's own return history into a linear VaR model treats that curve
 
 | Phase | Status |
 |---|---|
-| Core VaR/CVaR engine, three methods, Streamlit dashboard | Complete |
+| Core VaR/CVaR engine, three methods, Streamlit dashboard | In progress |
 | Migration from yfinance to Polygon.io | In progress |
 | Black-Scholes pricing, Greeks, implied volatility | Planned |
 | Delta-gamma VaR extension for option positions | Planned |
